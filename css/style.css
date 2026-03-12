@@ -1,0 +1,26 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial, sans-serif;
+
+/* background midnight */
+background:linear-gradient(135deg,#0a1012,#203a43,#2c5364);
+}
+
+.content-box{
+max-width:420px;
+background:#d8eadf;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0, 0, 0, 0.4);
+text-align:center;
+}
+
+img{
+width:200px;
+margin-top:20px;
+border-radius:10px;
+}
